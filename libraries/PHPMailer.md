@@ -4,28 +4,18 @@
 
 PHPMailer is used to send emails.
 
-## 2. Progress
+## 2. Versions
 
 - Current version: 6.0.3
 - New version: 6.12.0
 
 Version 6.12.0 appears to be a stable release that is compatible with PHP 8.3 and has several security fixes and new features, while avoiding the extra work/risks of moving to a newer version.
 
-You can find a full list of releases at... https://github.com/phpmailer/phpmailer/releases
+You can find a full list of releases at... [https://github.com/phpmailer/phpmailer/releases](https://github.com/phpmailer/phpmailer/releases)
 
 ## 3. New Locaton
 
-The new location is /var/www/html/libraries_php/PHPMailer-6.12.0
-
-This is available on the following servers (before migration)...
-
-| Current Server | Available? |
-|------|---------|
-| alpha | yes |
-| bravo | yes |
-| echo | yes |
-| test | yes |
-| nightingale | yes |
+The new location is /var/www/html/libraries_php/PHPMailer-6.12.0. You can find a copy of this in this location on bravo.
 
 ## 4. Code Changes Required in Apps
 
@@ -47,8 +37,3 @@ require_once ("../../libraries_php/PHPMailer-6.12.0/src/Exception.php");
 
 Otherwise, this library appears to be backwards compatible, and there are no other changes required that we currently know of. If you come across any, please let me know, and I will add them here.
 
-## 5. Change History
-
-| Date | Changes |
-|------|---------|
-| 20/11/2026 | Initial documentation |
