@@ -21,6 +21,6 @@ Each guide explains:
 | phpdocx | 12 |  |  |  |
 | PHPExcel | 1.8.0 |  |  |  |
 | [PHPMailer](https://github.com/gary-pollock-digital/php-library-upgrade-guides/blob/main/libraries/PHPMailer.md) | 6.0.3 | 6.12.0 | yes | no |
-| PHPSpreadsheet | 1.14.1.0 |  |  |  |
+| PHPSpreadsheet | 1.14.1.0 | 5.12.0 |  |  |
 
 
