@@ -1,4 +1,4 @@
-# PHPMailer – Upgrade Guide
+# mPDF – Upgrade Guide
 
 ## 1. Overview
 
