@@ -20,6 +20,6 @@ For each library, a guide will explains:
 | phpdocx | 12 | being investigated (paid licence registered by domain) |  |  |
 | [PHPExcel](https://github.com/gary-pollock-digital/php-library-upgrade-guides/blob/main/libraries/PHPSpreadsheet.md) | 1.8.0 | PHPSpreadsheet 5.12.0 |  |  |
 | [PHPMailer](https://github.com/gary-pollock-digital/php-library-upgrade-guides/blob/main/libraries/PHPMailer.md) | 6.0.3 | 6.12.0 | yes | no |
-| [PHPSpreadsheet](https://github.com/gary-pollock-digital/php-library-upgrade-guides/blob/main/libraries/PHPSpreadsheet.md) | 1.14.1.0 | 5.12.0 |  |  |
+| [PHPSpreadsheet](https://github.com/gary-pollock-digital/php-library-upgrade-guides/blob/main/libraries/PHPSpreadsheet.md) | 1.14.1.0 | 5.12.0 | yes |  |
 
 
