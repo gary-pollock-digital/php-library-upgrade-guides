@@ -4,10 +4,13 @@
 
 PHPSpreadsheet is used to read, write, and edit various spreadsheet file formats such as Microsoft Excel.
 
+Note that PHPExcel is no longer maintained and has been superseded by PHPSpreadsheet. There is no version of PHPExcel that is compatible with PHP 8.3. Apps currently using PHPExcel will need to be updated to use PHPSpreadsheet.
+
 ## 2. Versions
 
-- Current version: 1.14.1.0
-- New version: 5.12.0
+- Current version (PHPSpreadsheet): 1.14.1.0
+- Current version (PHPExcel): 1.8.0
+- New version (PHPSpreadsheet): 5.12.0
 
 Version 5.12.0 is the latest stable release and is compatible with PHP 8.3.
 
@@ -31,5 +34,6 @@ require_once ("../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_1.14.
 require_once ("../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_5.12.0/autoload.php");
 ```
 
-Some methods have been removed/replaced, so some other code changes may be required. If you come across any, please let me know, and I will add them here.
+Some methods have been removed/replaced, so some other code changes may be required, especially when updating apps currently using  PHPExcel. 
 
+More details of changes involved can be added here, as and when they are found. If you come across any, please let me know.
