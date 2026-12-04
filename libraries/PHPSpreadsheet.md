@@ -25,13 +25,13 @@ The new location is... /var/www/html/libraries_php/PHPSpreadsheet/phpoffice_phps
 Code will need to updated to point to the new library files. For example,...
 
 ```
-require_once ("../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_1.14.1.0/vendor/autoload.php");
+require_once "../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_1.14.1.0/vendor/autoload.php";
 ```
 
 ...will become...
 
 ```
-require_once ("../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_5.12.0/autoload.php");
+require_once "../../libraries_php/PHPSpreadsheet/phpoffice_phpspreadsheet_5.12.0/autoload.php";
 ```
 
 Some methods have been removed/replaced, so some other code changes may be required, especially when updating apps currently using  PHPExcel. 
